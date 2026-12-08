@@ -34,5 +34,9 @@ namespace MVCViewsTest.Controllers
         {
             return View("~/Views/test/ourmission.cshtml");
         }
+        public ViewResult About()
+        {
+            return View("~/views/home/about.cshtml");
+        }
     }
 }
